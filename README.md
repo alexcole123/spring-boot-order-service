@@ -163,7 +163,7 @@ This project fulfills all requirements:
 
 ## 👨‍💻 Author
 
-**Alex** - [GitHub Profile](https://github.com/yourusername)
+**Alex Cole** - [GitHub Profile](https://github.com/alexcole123)
 
 ## 📄 License
 
